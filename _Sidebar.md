@@ -11,7 +11,7 @@
   - [DB Schema](https://github.com/codestates/mobees/wiki/DB-Schema)
   - Prototype
   - [Wireframe](https://github.com/codestates/mobees/wiki/Wireframe)
-  - UI Design
+  - [UI Design](https://github.com/codestates/mobees/wiki/UI-Design)
   - Final App View
   - API
   - FlowChart
