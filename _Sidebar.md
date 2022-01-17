@@ -8,7 +8,7 @@
 - 기획
 
   - Requirements
-  - DB schema
+  - [DB Schema](https://github.com/codestates/mobees/wiki/DB-Schema)
   - Prototype
   - Wireframe
   - UI Design
