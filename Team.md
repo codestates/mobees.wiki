@@ -10,10 +10,6 @@
 
 ## Team node & npm 버전 통일
 
- node -v
+ * node v16.13.0
 
- * v16.13.0
-
- npm -v
-
- * 8.1.0
+ * npm  v8.1.0
