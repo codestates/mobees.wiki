@@ -13,7 +13,7 @@
   - [Wireframe](https://github.com/codestates/mobees/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/mobees/wiki/UI-Design)
   - Final App View
-  - API
+  - [API Documents](https://github.com/codestates/mobees/wiki/API-Documents)
   - FlowChart
 
 - 기술 레퍼런스
