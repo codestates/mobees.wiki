@@ -3,7 +3,7 @@
 - 팀
 
   - Worklog
-  - 
+  - Team Rules
 
 - 기획
 
