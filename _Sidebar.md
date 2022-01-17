@@ -9,7 +9,7 @@
 
   - Requirements
   - [DB Schema](https://github.com/codestates/mobees/wiki/DB-Schema)
-  - Prototype
+  - [Prototype](https://github.com/codestates/mobees/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/mobees/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/mobees/wiki/UI-Design)
   - Final App View
