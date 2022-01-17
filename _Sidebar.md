@@ -3,7 +3,7 @@
 - 팀
 
   - Worklog
-  - Team Rules
+  - [TEAM](https://github.com/codestates/mobees/wiki/Team)
 
 - 기획
 
