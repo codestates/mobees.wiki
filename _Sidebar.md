@@ -1,4 +1,4 @@
-- [HOME](https://github.com/codestates/mobees/wiki)
+- [홈](https://github.com/codestates/mobees/wiki)
 
 - 팀
 
