@@ -1,9 +1,9 @@
-- 홈
+- [HOME](https://github.com/codestates/mobees/wiki)
 
 - 팀
 
   - Worklog
-  - [TEAM](https://github.com/codestates/mobees/wiki/Team)
+  - [Team](https://github.com/codestates/mobees/wiki/Team)
 
 - 기획
 
