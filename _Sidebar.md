@@ -14,7 +14,7 @@
   - [UI Design](https://github.com/codestates/mobees/wiki/UI-Design)
   - Final App View
   - [API Documents](https://github.com/codestates/mobees/wiki/API-Documents)
-  - FlowChart
+  - [Flow Chart](https://github.com/codestates/mobees/wiki/FlowChart)
 
 - 기술 레퍼런스
 
