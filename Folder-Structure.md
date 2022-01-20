@@ -1,1 +1,1 @@
-## [Flow Chart](https://www.figma.com/file/hanJhxlMdBCATeZ3NkYXoU/mobees---back?node-id=0%3A1)
+## [Folder Structure](https://www.figma.com/file/hanJhxlMdBCATeZ3NkYXoU/mobees---back?node-id=0%3A1)
