@@ -18,5 +18,5 @@
 
 - 기술 레퍼런스
   - [Stack](https://github.com/codestates/mobees/wiki/Stack)
-
+  - [Flow Chart](https://github.com/codestates/mobees/wiki/Folder-Structure)
 - SideBar Guide Reference
