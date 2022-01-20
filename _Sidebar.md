@@ -15,8 +15,9 @@
   - Final App View
   - [API Documents](https://github.com/codestates/mobees/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/mobees/wiki/FlowChart)
+  - [Folder Structure](https://github.com/codestates/mobees/wiki/Folder-Structure)
 
 - 기술 레퍼런스
   - [Stack](https://github.com/codestates/mobees/wiki/Stack)
-  - [Folder Structure](https://github.com/codestates/mobees/wiki/Folder-Structure)
+
 - SideBar Guide Reference
