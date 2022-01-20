@@ -1,1 +1,1 @@
-[Wireframe](https://syngh503.gitbook.io/first-project-mobees/)
+[Wireframe](https://www.figma.com/file/ZUbq9cPRbEQjFAyiZmB2cc/mobees)
