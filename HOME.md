@@ -2,18 +2,46 @@
 
 ## LOGO
 
+- 
+
 ## About
 
-`"영화를 사랑하는 사람들의 추억을 기록하는 파트너" mobees 입니다 :)`
+"영화를 사랑하는 사람들의 추억을 기록하는 파트너" mobees 입니다 :)
 
-정말 인상깊었던 영화를 보면서, 영화를 봤던 추억을 더 소중하게 간직하고 싶다는 생각이 든 적 있나요?
+정말 인상 깊었던 영화를 보면서, 영화를 봤던 추억을 더 소중하게 간직하고 싶다는 생각이 든 적 있나요?
 
-`mobees` 서비스는 예전 영화표를 수집하여 기록을 남기던 것을 온라인으로 옮겨와 더욱 편리하고 오래도록 간직할 수 이용할 수 있게 만든 서비스입니다.
+mobees 서비스는 예전 영화표를 수집하여 기록을 남기던 것을 온라인으로 옮겨와 더욱 편리하고 오래도록 간직할 수 이용할 수 있게 만든 서비스입니다.
 
-가장 인상 깊었던 장면과, 영화를 봤던 장소, 날짜, 그리고 그 당시 느꼈던 감정을 짤막하게 기록하면,
+### Feature
 
-그것이 포토 티켓으로 남아 시간이 지나도 그 때의 추억을 생생하게 기억할 수 있습니다. 
+- 내가 원하는 사진으로 포토 티켓을 만들어 나만의 티켓 저장소를 만들 수 있어요.
 
-또한 유저들 간 서로 포토티켓을 보고 영화에 대한 느낌을 공유하고 '좋아요' 와 '댓글'로 소통할 수 있는 플랫폼입니다. 
+    Create my own ticket store by making photo tickets with the pictures I want.
 
-영화를 사랑하는 사람들과 영화에 대한 추억을 간직하고 싶은 유저들이 꿀통에 모여드는 꿀벌처럼 이 플랫폼으로 모여드는 상상을 하며 무비와 발음이 비슷한 `mobees`로 명명하였습니다.
+- 포토 티켓에 영화관, 날짜, 시간, 좌석 그리고 짧은 후기까지 세세하게 기록을 남길 수 있어요.
+
+    Leave detailed records of movie theaters, dates, times, seats, and even short reviews on the photo ticket.
+
+- 다른 사람들의 포토 티켓을 확인할 수 있어요.
+
+    Check other people's photo tickets
+
+- 마음에 드는 포토티켓에 좋아요 버튼을 눌러주세요.
+
+    Press like on other people's photo tickets.
+
+- 다른 사람들의 포토 티켓에 댓글을 작성하고 공감할 수 있어요.
+
+    Write comments and sympathize with other people's photo tickets.
+
+- 영화의 장르별로 필터링해서 내가 가장 좋아하는 장르의 영화의 포토 티켓만 확인할 수 있어요.
+
+    Check the photo ticket of my favorite genre of movie by filtering it by genre of movie.
+
+- 실시간 업데이트 되는 게시물들을 통해 영화 트랜드를 확인해보세요. 
+
+    Check out the movie trends through real-time updated posts.
+
+- 반응형 웹을 통해 다양한 디바이스에서 편하게 체험하실 수 있습니다.
+
+    experience it comfortably on various devices through the responsive web.
