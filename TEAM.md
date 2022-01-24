@@ -41,6 +41,7 @@ PR 제목
 [Client] / #88 / edit: readme
 
 PR 본문
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
 
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
@@ -67,6 +68,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 Feat: Add get data api function
 !BREAKING CHANGE: change API arguments
 ```
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 ## Lint 규칙
  - semistandard 를 따릅니다.
