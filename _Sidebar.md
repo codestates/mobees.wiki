@@ -7,7 +7,6 @@
 
 - 기획
 
-  - [General Idea & Concept](https://github.com/codestates/mobees/wiki/General-Idea-&-Concept)
   - [Requirements](https://github.com/codestates/mobees/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/mobees/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/mobees/wiki/Wireframe)
