@@ -1,1 +1,10 @@
 ## [Wireframe](https://www.figma.com/file/ZUbq9cPRbEQjFAyiZmB2cc/mobees)
+
+![1](https://media.discordapp.net/attachments/931440146132398130/935967000927277106/2022-01-27_3.36.37.png?width=1148&height=819)
+![2](https://media.discordapp.net/attachments/931440146132398130/935967001166368808/2022-01-27_3.36.52.png?width=1148&height=819)
+![3](https://media.discordapp.net/attachments/931440146132398130/935967001380266014/2022-01-27_3.37.08.png?width=1148&height=819)
+![4](https://media.discordapp.net/attachments/931440146132398130/935967001598361660/2022-01-27_3.37.17.png?width=1148&height=819)
+![5](https://media.discordapp.net/attachments/931440146132398130/935967002500169798/2022-01-27_3.37.48.png?width=1148&height=819)
+![6](https://media.discordapp.net/attachments/931440146132398130/935967001824858162/2022-01-27_3.37.25.png?width=1148&height=819)
+![7](https://media.discordapp.net/attachments/931440146132398130/935967002093301790/2022-01-27_3.37.39.png?width=586&height=817)
+![8](https://media.discordapp.net/attachments/931440146132398130/935967002760200212/2022-01-27_3.38.09.png?width=588&height=817)
