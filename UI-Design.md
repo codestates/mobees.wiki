@@ -1,1 +1,4 @@
-cc
+![1](https://media.discordapp.net/attachments/931440146132398130/935964651508891648/2022-01-27_3.28.54.png)
+![2](https://media.discordapp.net/attachments/931440146132398130/935964651961856050/2022-01-27_3.29.12.png?width=1236&height=818)
+![3](https://media.discordapp.net/attachments/931440146132398130/935964211178266684/2022-01-27_3.24.31.png)
+![4](https://media.discordapp.net/attachments/931440146132398130/935964210930798702/2022-01-27_3.24.48.png)
