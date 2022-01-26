@@ -2,7 +2,7 @@
 
 ## LOGO
 
-![logo](https://media.discordapp.net/attachments/932979492937420820/934333343569440818/unknown.png)
+![logo](https://media.discordapp.net/attachments/931440146132398130/935965373151473664/2022-01-27_3.32.03.png)
 * 예시 이미지
 
 `movie + bees = mobees`
