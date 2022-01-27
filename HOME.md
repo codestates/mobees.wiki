@@ -49,7 +49,3 @@
 - `실시간 업데이트` 되는 게시물들을 통해 영화 트랜드를 확인해보세요. 
 
     Check out the movie trends through real-time updated posts.
-
-- `반응형 웹`을 통해 다양한 디바이스에서 편하게 체험하실 수 있습니다.
-
-    experience it comfortably on various devices through the responsive web.
