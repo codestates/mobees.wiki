@@ -16,7 +16,32 @@
 - Contributions: 
 </details>
 <details><summary>박신영</summary> 
-- Position:
-- Stack:
+- Position: Full stack
+- Stack: Node.js, Express, MySql, Sequelize, React, AWS S3, EC2, RDS, Code pipeline
 - Contributions: 
+  - Basic
+    - 아이디어 기획 
+    - 프로젝트 흐름 및 테스크 관리 
+    - API 문서 작성
+    - DB 스키마 작성 
+    - 와이어프레임 작성
+    
+  - Front 
+    - 메인 무비 페이지 
+    - 메인 무비 페이지 더보기 기능 
+    - 메인 무비 상세 페이지 
+    - 메인 무비 상세 댓글 
+   
+  - Back 
+    - 자체 회원가입 기능 
+    - 로그인 기능
+    - 로그아웃 기능
+    - 회원 정보 수정 기능 
+    - 회원 탈퇴 기능 
+    - 메인 무비 리스트 기능 (페이지네이션) 
+    - 메인 무비 상세 기능
+    - 메인 무비 장르별 리스트 기능 
+    - 댓글 작성 기능 
+    
+
 </details>
