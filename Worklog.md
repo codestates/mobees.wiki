@@ -2,22 +2,31 @@
 
 <details><summary>이지영</summary> 
 - Position:
+
 - Stack:
+
 - Contributions: 
 </details>
 <details><summary>이재협</summary> 
 - Position:
+
 - Stack:
+
 - Contributions: 
 </details>
 <details><summary>양다은</summary> 
 - Position:
+
 - Stack:
-- Contributions: 
+
+- Contributions:  
 </details>
 <details><summary>박신영</summary> 
+
 - Position: Full stack
+
 - Stack: Node.js, Express, MySql, Sequelize, React, AWS S3, EC2, RDS, Code pipeline
+
 - Contributions: 
   - Basic
     - 아이디어 기획 
