@@ -11,7 +11,7 @@
   - [DB Schema](https://github.com/codestates/mobees/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/mobees/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/mobees/wiki/UI-Design)
-  - Final App View
+  - [Final App View](https://github.com/codestates/mobees/wiki/Final-App-View)
   - [API Documents](https://github.com/codestates/mobees/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/mobees/wiki/FlowChart)
   - [Folder Structure](https://github.com/codestates/mobees/wiki/Folder-Structure)
