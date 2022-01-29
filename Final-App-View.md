@@ -2,13 +2,14 @@
 <details>
 <summary>회원가입</summary>
 <div markdown="1">       
+
 </div>
 </details>
 
 <details>
 <summary>로그인</summary>
 <div markdown="1">       
-<img src=""/>
+
 </div>
 </details>
 
